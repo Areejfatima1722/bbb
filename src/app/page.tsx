@@ -57,3 +57,4 @@ export default function Page(){
       <footer className="text-center p-4 bg-pink-500 text-white mt-auto">© 2026</footer>
     </div>
   );
+}
